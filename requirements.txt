@@ -1,5 +1,8 @@
 # Dépendances du projet
-
-numpy
-pandas
-opencv-python
+matplotlib==3.10.7
+mplcursors==0.7
+networkx==3.5
+numpy==2.2.6
+pyserial==3.5
+pandas==2.3.3
+opencv-python==4.12.0.88
